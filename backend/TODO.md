@@ -1,0 +1,5 @@
+- [x] Fix the function name in BulkUpload.jsx from bulkUploadLeads to bulkUpload
+- [x] Test the bulk upload functionality - Fixed the TypeError, bulk upload now works and properly validates data
+- [x] Make program/stage/source assignments optional in bulk upload to prevent validation errors
+- [x] Fix date format parsing for next_followup_date in bulk upload
+- [x] Implement filtering leads by upload_batch when upload_batch parameter is present in URL
